@@ -1,0 +1,82 @@
+{
+ "CCA|1": {
+  "agree": 0.099,
+  "sheet": 0.88,
+  "junk_in_rest": 0.109
+ },
+ "CCA|2": {
+  "agree": 0.036,
+  "sheet": 0.416,
+  "junk_in_rest": 0.199
+ },
+ "CCA|3": {
+  "agree": 0.004,
+  "sheet": 0.042,
+  "junk_in_rest": 0.372
+ },
+ "CCA|4": {
+  "agree": 0.013,
+  "sheet": 0.044,
+  "junk_in_rest": 0.729
+ },
+ "DCCA|1": {
+  "agree": 0.973,
+  "sheet": 0.973,
+  "junk_in_rest": 0.0
+ },
+ "DCCA|2": {
+  "agree": 0.972,
+  "sheet": 0.995,
+  "junk_in_rest": 0.0
+ },
+ "DCCA|3": {
+  "agree": 0.948,
+  "sheet": 0.92,
+  "junk_in_rest": 0.0
+ },
+ "DCCA|4": {
+  "agree": 0.9,
+  "sheet": 0.972,
+  "junk_in_rest": 0.0
+ },
+ "DCCAE1|1": {
+  "agree": 0.969,
+  "sheet": 0.976,
+  "junk_in_rest": 0.0
+ },
+ "DCCAE1|2": {
+  "agree": 0.97,
+  "sheet": 0.992,
+  "junk_in_rest": 0.005
+ },
+ "DCCAE1|3": {
+  "agree": 0.949,
+  "sheet": 0.921,
+  "junk_in_rest": 0.0
+ },
+ "DCCAE1|4": {
+  "agree": 0.897,
+  "sheet": 0.983,
+  "junk_in_rest": 0.006
+ },
+ "DCCAE10|1": {
+  "agree": 0.963,
+  "sheet": 0.989,
+  "junk_in_rest": 0.11
+ },
+ "DCCAE10|2": {
+  "agree": 0.953,
+  "sheet": 0.965,
+  "junk_in_rest": 0.0
+ },
+ "DCCAE10|3": {
+  "agree": 0.932,
+  "sheet": 0.901,
+  "junk_in_rest": 0.0
+ },
+ "DCCAE10|4": {
+  "agree": 0.878,
+  "sheet": 0.974,
+  "junk_in_rest": 0.092
+ }
+}
